@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.grimpette",
   "repo": "NDesumeur/neodex-plugin-grimpette",
-  "version": "1.4.0",
-  "sha256": "cae2dacc3f8384b9a8607c5de90f6233ef2f39651ee93d267ceee2ee846b7344",
-  "approvedAt": "2026-11-25T17:16:42.823Z",
+  "version": "1.4.1",
+  "sha256": "9408f23b60ac8de8a56acebbe66b3d0920b656b2ca38a1443ee4e9dcdc181c77",
+  "approvedAt": "2026-12-03T13:21:54.606Z",
   "neobase": ">=4.0.0",
-  "signature": "eM9bcqpbcwWsZlrP6ds+Vk/nXW73jDZN2/FrXLHtaLCXvjoj6rCDZVAzydNSJsD8zzqGpF/6LkxqRp68t0yNBg=="
+  "signature": "c6SMH5ukgNyXzh+SiXBAEnrGuZoh2abdkaPq8BHqUxcDtWKsPZ6MaaDwudVVn2QmPpmQPBFRCX19vJweUXzOBA=="
 }
